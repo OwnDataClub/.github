@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeiserX/OwnDataClub/main/assets/brand/logo.svg">
-    <img src="https://raw.githubusercontent.com/GeiserX/OwnDataClub/main/assets/brand/logo-light.svg" alt="OwnDataClub" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OwnDataClub/OwnDataClub/main/assets/brand/logo.svg">
+    <img src="https://raw.githubusercontent.com/OwnDataClub/OwnDataClub/main/assets/brand/logo-light.svg" alt="OwnDataClub" width="420">
   </picture>
 </p>
 
